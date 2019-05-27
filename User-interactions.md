@@ -1,4 +1,0 @@
-# User interactions
-
-* Chatting
-* Liking
